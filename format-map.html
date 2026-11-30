@@ -1,14 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<title>Retail Format Map</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Retail Format Map</title><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: an agency format guide. A channel-by-substrate lineup first, then one capability sheet per format as a horizontal strip: unit photo, the brief, what the format can do, what is locked vs yours. */
+/* Layout: an agency format guide. A channel-by-substrate lineup first, then one capability sheet per format: the pieces drawn across the top, then the brief, what the format can do, what is locked vs yours. Sample photos are collected at the end. */
 :root{
   --bg:#F4F5F2;
   --paper:#FFFFFF;
@@ -85,11 +78,11 @@ section{padding-block:40px 0}
 .lineup .rowhd small{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--ink-2);letter-spacing:.04em}
 .cell{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:12px;min-width:0}
 .cell .u{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
-.cell .u img{width:96px;height:96px;object-fit:contain;border-radius:8px;display:block;background:#2A2D2C;max-width:100%}
 .cell .u b{display:block;font-family:var(--display);font-size:19px;line-height:1.1}
 .cell .u span{display:block;font-size:13px;color:var(--ink-2);margin-top:3px}
 .cell .u .n{font-size:14px;color:var(--ink)}
 .cell .plus{font-family:var(--mono);font-size:11px;color:var(--ink-2);letter-spacing:.08em;text-transform:uppercase;text-align:center;margin:-4px 0}
+.stack{display:grid;gap:8px;min-width:0}
 .cell.gum{border-color:var(--gummy)}
 .cell.cap{border-color:var(--accent)}
 .lineup-note{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
@@ -98,13 +91,7 @@ section{padding-block:40px 0}
 
 /* capability sheets */
 .sheet{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-top:18px;overflow:hidden}
-.sheet .top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);}
-.sheet .pic{background:var(--bg);padding:12px;display:grid;gap:8px;align-content:start}
-.sheet .pic img{width:100%;max-width:100%;aspect-ratio:1;object-fit:contain;border-radius:8px;display:block;background:#2A2D2C;border:1px solid var(--line)}
-.sheet .pic .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.sheet .pic .row2 img{aspect-ratio:1}
-.sheet .pic svg{width:100%;max-width:100%;height:auto;aspect-ratio:1;display:block;border-radius:8px;background:var(--paper);border:1px solid var(--line)}
-.sheet .pic figcaption{font-family:var(--mono);font-size:11px;color:var(--ink-2);line-height:1.35}
+.sheet .top{display:block}
 .sheet figure{margin:0}
 .sheet .txt{padding:20px 24px 22px;min-width:0}
 .sheet .num{font-family:var(--mono);font-size:12px;color:var(--ink-2);letter-spacing:.08em}
@@ -130,13 +117,53 @@ section{padding-block:40px 0}
 
 /* shells */
 .shells{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
-.shells img{max-width:100%;border-radius:10px;border:1px solid var(--line);display:block}
 
 /* decisions */
 ul.dec{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
 ul.dec li{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:14px}
 ul.dec li b{font-family:var(--display);font-size:17px;display:block;margin-bottom:2px}
 footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+
+
+/* illustrations: one line-drawing language for every unit, tinted by substrate */
+.gum{--tint:var(--gummy-soft)}
+.cap{--tint:var(--accent-soft)}
+.ill{display:block;width:96px;height:96px;max-width:100%;background:var(--bg);border-radius:8px;flex:none}
+.i-o{fill:var(--paper);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.i-n{stroke-width:1.75}
+.i-t{fill:var(--tint,var(--accent-soft))}
+.i-t2{fill:var(--gummy-soft)}
+.i-h{fill:none;stroke:var(--ink-2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.i-f{fill:none;stroke:var(--ink-2);stroke-width:1.25;stroke-dasharray:3 3}
+.i-p{fill:var(--paper);stroke:var(--ink);stroke-width:1}
+.i-d{fill:none;stroke:var(--ink-2);stroke-width:2.5;stroke-linecap:round}
+
+/* kit band: the pieces in one unit, drawn */
+.kit{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 24px;background:var(--bg);border-bottom:1px solid var(--line)}
+.kit figure{margin:0;display:flex;align-items:center;gap:12px;min-width:0}
+.kit .ill{width:84px;height:84px;background:var(--paper);border:1px solid var(--line)}
+.kit figcaption{min-width:0}
+.kit figcaption b{display:block;font-family:var(--display);font-size:17px;line-height:1.1}
+.kit figcaption span{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-2);margin-top:3px;max-width:24ch;line-height:1.35}
+.kit .join{font-family:var(--mono);font-size:20px;color:var(--ink-2)}
+.kit .opt{font-family:var(--mono);font-size:11px;color:var(--ink-2);border:1px dashed var(--ink-2);border-radius:6px;padding:4px 10px}
+.kit .more,.parts .more{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;white-space:nowrap}
+
+/* shells, drawn */
+.shellrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.shellrow figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 10px 12px;text-align:center}
+.shellrow svg{display:block;width:100%;max-width:150px;height:auto;margin:0 auto}
+.shellrow figcaption b{display:block;font-family:var(--display);font-size:16px;margin-top:6px}
+.shellrow figcaption span{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-2)}
+
+/* sample reference: every photo, grouped by format, at the end */
+.refgroup{margin-top:24px;scroll-margin-top:12px}
+.refgroup h3{font-size:20px;margin-bottom:10px}
+.refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.refgrid figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.refgrid img{width:100%;max-width:100%;aspect-ratio:1;object-fit:contain;display:block;background:#2A2D2C}
+.refgrid svg{width:100%;max-width:100%;height:auto;aspect-ratio:1;display:block;background:var(--paper)}
+.refgrid figcaption{padding:8px 10px 10px;font-family:var(--mono);font-size:11px;color:var(--ink-2);line-height:1.4}
 
 @media (max-width:860px){
   .brief{grid-template-columns:1fr}
@@ -146,37 +173,105 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
   .lineup .hd{display:none}
   .lineup .rowhd{padding:18px 4px 4px}
   .cell::before{content:attr(data-ch);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-  .sheet .top{grid-template-columns:1fr}
-  .sheet .pic{grid-template-columns:1fr 1fr;grid-auto-flow:row}
-  .sheet .pic .row2{grid-column:1/-1}
+  .kit{padding:14px 16px}
+  .kit .more,.parts .more{margin-left:0;flex-basis:100%;border-bottom:0;text-decoration:underline}
+  .sheet .txt{padding:18px 16px 20px}
   .cols{grid-template-columns:1fr}
   .shells{grid-template-columns:1fr}
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-
-.site{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.site a{color:var(--ink-2);text-decoration:none;padding-bottom:2px;border-bottom:2px solid transparent}
-.site a:hover{color:var(--ink)}
-.site a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
 </style>
-</head>
-<body>
 
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-jar" viewBox="0 0 120 120">
+  <rect class="i-o i-t" x="37" y="16" width="46" height="17" rx="3.5"/>
+  <path class="i-h" d="M46 20.500v8M53 20.500v8M60 20.500v8M67 20.500v8M74 20.500v8"/>
+  <path class="i-o" d="M42 33h36v4q12 2 12 14v45q0 10-10 10h-40q-10 0-10-10v-45q0-12 12-14z"/>
+  <path class="i-o i-t" d="M30 58h60v30h-60z"/>
+  <path class="i-h" d="M40 68h26M40 76h40"/>
+</symbol>
+<symbol id="i-jar-sm" viewBox="0 0 120 120">
+  <rect class="i-o i-t" x="42" y="50" width="36" height="13" rx="3"/>
+  <path class="i-h" d="M49 53.500v6M55 53.500v6M60 53.500v6M65 53.500v6M71 53.500v6"/>
+  <path class="i-o" d="M46 63h28v3q9 2 9 11v20q0 9-9 9h-28q-9 0-9-9v-20q0-9 9-11z"/>
+  <path class="i-o i-t" d="M37 79h46v17h-46z"/>
+  <path class="i-h" d="M44 85h18M44 90.500h30"/>
+</symbol>
+<symbol id="i-container" viewBox="0 0 120 120">
+  <rect class="i-o" x="32" y="38" width="56" height="68" rx="7"/>
+  <rect class="i-o i-t" x="29" y="16" width="62" height="25" rx="7"/>
+  <path class="i-h" d="M42 52v42"/>
+  <circle class="i-h" cx="62" cy="74" r="8"/>
+</symbol>
+<symbol id="i-pouch" viewBox="0 0 120 120">
+  <path class="i-o" d="M36 18h48a3 3 0 0 1 3 3v78a5 5 0 0 1-5 5h-44a5 5 0 0 1-5-5v-78a3 3 0 0 1 3-3z"/>
+  <path class="i-h" d="M33 31h54M33 25h5M82 25h5M33 96q27-9 54 0"/>
+  <rect class="i-o i-t i-n" x="43" y="44" width="34" height="26" rx="2"/>
+  <path class="i-h" d="M43 78h34M43 85h22"/>
+</symbol>
+<symbol id="i-tin" viewBox="0 0 120 120">
+  <path class="i-o i-t" d="M38 38v7a35 12 0 0 0 70 0v-7"/>
+  <ellipse class="i-o i-t" cx="73" cy="38" rx="35" ry="12"/>
+  <path class="i-o" d="M12 72v15a40 15 0 0 0 80 0v-15"/>
+  <ellipse class="i-o" cx="52" cy="72" rx="40" ry="15"/>
+  <ellipse class="i-h" cx="52" cy="73" rx="34" ry="11.500"/>
+  <g transform="rotate(-18 40 73)"><rect class="i-o i-t i-n" x="30" y="69" width="20" height="8" rx="4"/><path class="i-h" d="M40 69v8"/></g>
+  <g transform="rotate(8 53 67)"><rect class="i-o i-t i-n" x="43" y="63" width="20" height="8" rx="4"/><path class="i-h" d="M53 63v8"/></g>
+  <g transform="rotate(16 65 76)"><rect class="i-o i-t i-n" x="55" y="72" width="20" height="8" rx="4"/><path class="i-h" d="M65 72v8"/></g>
+</symbol>
+<symbol id="i-blister" viewBox="0 0 120 120">
+  <rect class="i-o" x="5" y="27" width="110" height="66" rx="3"/>
+  <path class="i-f" d="M38 27v66M77 27v66"/>
+  <path class="i-h" d="M11 40h19M11 47h21M11 54h14"/>
+  <rect class="i-t" x="11" y="66" width="21" height="18" rx="2"/>
+  <rect class="i-o i-t i-n" x="42.500" y="33" width="30" height="54" rx="3"/>
+  <rect class="i-o i-t i-n" x="81" y="33" width="30" height="54" rx="3"/>
+  <rect class="i-p" x="46" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="79" width="10" height="4" rx="2"/>
+</symbol>
+<symbol id="i-carton" viewBox="0 0 120 120">
+  <path class="i-o i-t" d="M24 38l14-14h52l-14 14z"/>
+  <path class="i-o" d="M76 38l14-14v64l-14 14z"/>
+  <path class="i-o" d="M24 38h52v64h-52z"/>
+  <rect class="i-t" x="33" y="50" width="34" height="22" rx="2"/>
+  <path class="i-h" d="M33 82h34M33 89h22"/>
+</symbol>
+<symbol id="i-carton-tin" viewBox="0 0 120 120">
+  <path class="i-o i-t" d="M24 38l14-14h52l-14 14z"/>
+  <path class="i-o" d="M76 38l14-14v64l-14 14z"/>
+  <path class="i-o" d="M24 38h52v64h-52z"/>
+  <ellipse class="i-o i-t i-n" cx="50" cy="62" rx="17" ry="7"/>
+  <path class="i-h" d="M33 62v5a17 7 0 0 0 34 0v-5M33 86h34M33 92h22"/>
+</symbol>
+<symbol id="i-shell-one" viewBox="0 0 120 60">
+  <path class="i-o i-t" d="M56 18h38a12 12 0 0 1 0 24H56z"/>
+  <path class="i-o i-t" d="M64 16H28a14 14 0 0 0 0 28h36z"/>
+</symbol>
+<symbol id="i-shell-two" viewBox="0 0 120 60">
+  <path class="i-o i-t2" d="M56 18h38a12 12 0 0 1 0 24H56z"/>
+  <path class="i-o i-t" d="M64 16H28a14 14 0 0 0 0 28h36z"/>
+</symbol>
+<symbol id="i-shell-clear" viewBox="0 0 120 60">
+  <path class="i-o" d="M56 18h38a12 12 0 0 1 0 24H56z"/>
+  <path class="i-o" d="M64 16H28a14 14 0 0 0 0 28h36z"/>
+  <path class="i-d" d="M30 26h.01M38 34h.01M46 25h.01M54 33h.01M36 22h.01M72 26h.01M80 34h.01M88 27h.01M74 36h.01M94 34h.01M26 34h.01M46 37h.01"/>
+</symbol>
+</defs></svg>
 <div class="wrap">
 <header>
   <div class="eyebrow">Stasis &amp; Thesis · Packaging format guide for the agency</div>
   <h1>Retail Format Map</h1>
-  <p class="lede">What we need designed, what each format can do, and what is already decided. Everything pictured is inspiration for the unit, never the look. Shape, colour, finish, closure and artwork are yours unless a line says locked.</p>
-  <div class="meta"><span>Owner: Molly</span><span>Updated 3 Nov 2026</span><span>v2</span></div>
+  <p class="lede">What we need designed, what each format can do, and what is already decided. The drawings show which unit we mean, never how it should look. Shape, colour, finish, closure and artwork are yours unless a line says locked. Photos of the physical samples are collected at the end.</p>
+  <div class="meta"><span>Owner: Molly</span><span>Updated 18 Nov 2026</span><span>v9</span></div>
   <div class="brief">
     <div><div class="k">Substrates</div><div class="v">Gummy · Capsule</div><div class="s">Two and only two. Every capsule product is two capsules per serving. Nothing mixes substrates.</div></div>
     <div><div class="k">Serving sizes</div><div class="v">25 for DTC · 14 for retail</div><div class="s">Both substrates follow the same split. One exception: the blister runs at 14, 12 or 7 day depending on product, so its cavity count changes per SKU.</div></div>
-    <div><div class="k">Formats to design</div><div class="v">Five, four will ship</div><div class="s">Gummy jar, premium refillable container, refill pouch, and for retail capsules either a travel tin or a blister trifold. Both get designed so the choice is made with work in hand. Each needs a secondary pack.</div></div>
+    <div><div class="k">Formats to design</div><div class="v">Five</div><div class="s">Gummy jar, premium refillable container, refill pouch, and two for retail capsules: a blister trifold and a travel tin. Both retail capsule formats ship, and each needs a secondary pack.</div></div>
   </div>
 </header>
 
 <section id="lineup">
-  <div class="sechead"><h2>The lineup</h2><p>Substrate down, channel across. One format per cell, except retail capsules, which is a this or that: blister or travel tin, and we still have to decide which 14 count goes to retail.</p></div>
+  <div class="sechead"><h2>The lineup</h2><p>Substrate down, channel across. One format per cell, except retail capsules, which get two: the blister trifold and the travel tin both go to retail.</p></div>
   <div class="lineup">
     <div class="hd"></div>
     <div class="hd big">DTC</div>
@@ -184,21 +279,25 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
 
     <div class="rowhd">Gummy <small>Stasis Kids · Thesis Kids</small></div>
     <div class="cell gum" data-ch="DTC">
-      <div class="u"><img src="u/jar-25.jpg" alt="Frosted plastic gummy jar with a white cap"><div><b>Gummy jar</b><span class="n">25 servings</span><span>Plastic jar. Thicker wall available.</span></div></div>
+      <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a plastic gummy jar with a screw cap"><use href="#i-jar"/></svg><div><b>Gummy jar</b><span class="n">25 servings</span><span>Plastic jar. Thicker wall available.</span></div></div>
     </div>
     <div class="cell gum" data-ch="Retail">
-      <div class="u"><img src="u/jar-14.jpg" alt="Smaller solid white plastic gummy jar"><div><b>Gummy jar</b><span class="n">14 servings</span><span>Same format, retail size.</span></div></div>
+      <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of the same gummy jar at a smaller size"><use href="#i-jar-sm"/></svg><div><b>Gummy jar</b><span class="n">14 servings</span><span>Same format, retail size.</span></div></div>
     </div>
 
     <div class="rowhd">Capsule <small>Adult range · 2 per serving</small></div>
     <div class="cell cap" data-ch="DTC">
-      <div class="u"><img src="u/aluminum.jpg" alt="Gold anodised aluminum container with lid"><div><b>Premium refillable container</b><span class="n">25 day · 50 capsules</span><span>Keep-forever vessel, any material. Ships with a refill pouch inside.</span></div></div>
+      <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a lidded refillable container"><use href="#i-container"/></svg><div><b>Premium refillable container</b><span class="n">25 day · 50 capsules</span><span>Keep-forever vessel. Likely premium aluminum, possibly a glass jar.</span></div></div>
+      <div class="plus">+ always with</div>
+      <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a flat capsule refill pouch"><use href="#i-pouch"/></svg><div><b>Refill pouch</b><span class="n">25 day · 50 capsules</span><span>Ships inside the container on the first order. Sold alone as the refill after that.</span></div></div>
     </div>
-    <div class="cell cap" data-ch="Retail">
-      <div class="plus" style="text-align:left;margin:0;color:var(--accent)">This or that · one 14 count goes to retail · not yet decided</div>
-      <div class="u"><img src="u/blister-open.jpg" alt="Open trifold showing two blister panels of capsules"><div><b>Option A · Blister trifold</b><span class="n">14 · 12 · 7 day by product</span><span>Foil blister in a trifold + secondary pack.</span></div></div>
-      <div class="plus">or</div>
-      <div class="u"><img src="u/tin-open.jpg" alt="Small yellow travel tin open with loose capsules inside"><div><b>Option B · Travel tin</b><span class="n">14 servings · 28 capsules</span><span>Refillable. Tin + pouch + secondary pack.</span></div></div>
+    <div class="stack">
+      <div class="cell cap" data-ch="Retail">
+        <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of an open trifold holding two blister cards of capsules"><use href="#i-blister"/></svg><div><b>Blister trifold</b><span class="n">14 · 12 · 7 day by product</span><span>Foil blister in a trifold + secondary pack.</span></div></div>
+      </div>
+      <div class="cell cap" data-ch="Retail">
+        <div class="u"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a small round tin, open, with loose capsules inside"><use href="#i-tin"/></svg><div><b>Travel tin</b><span class="n">14 servings · 28 capsules</span><span>Refillable. Tin + pouch, inside a secondary pack.</span></div></div>
+      </div>
     </div>
   </div>
   <div class="lineup-note">
@@ -209,14 +308,11 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
 </section>
 
 <section id="formats">
-  <div class="sechead"><h2>Format capabilities</h2><p>One sheet per format. Left: the brief. Middle: what the format can physically do. Right: locked versus yours.</p></div>
+  <div class="sechead"><h2>Format capabilities</h2><p>One sheet per format. Across the top: the pieces in one unit. Below: the brief, what the format can physically do, and locked versus yours.</p></div>
 
   <article class="sheet" id="jar">
+    <div class="kit gum"><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of the larger gummy jar"><use href="#i-jar"/></svg><figcaption><b>25 serving jar</b><span>DTC</span></figcaption></figure><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of the smaller gummy jar"><use href="#i-jar-sm"/></svg><figcaption><b>14 serving jar</b><span>Retail. Same jar, scaled down.</span></figcaption></figure><span class="opt">Your call: jar alone on shelf, or in a secondary pack that shows the jar</span><a class="more" href="#ref-jar">Sample photos</a></div>
     <div class="top">
-      <div class="pic">
-        <figure><img src="u/jar-25.jpg" alt="Frosted plastic gummy jar, 25 serving size"><figcaption>25 serving jar, current Stasis Kids. Label and jar are inspiration only.</figcaption></figure>
-        <figure><img src="u/jar-14.jpg" alt="Smaller white plastic gummy jar"><figcaption>Unprinted sample at the smaller size.</figcaption></figure>
-      </div>
       <div class="txt">
         <div class="num">FORMAT 01</div>
         <div class="title"><h3>Gummy jar</h3><span class="pill g">gummy</span><span class="pill dtc">DTC</span><span class="pill retail">Retail</span></div>
@@ -242,20 +338,16 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
           </div>
           <div>
             <div class="lockd"><h4>Locked</h4><ul><li>Plastic. No tin for gummies.</li><li>Two sizes, 25 and 14 servings.</li></ul></div>
-            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Jar shape and proportions.</li><li>Cap style and colour.</li><li>Material finish and opacity.</li><li>Label or print artwork.</li></ul></div>
+            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Jar shape and proportions.</li><li>Cap style and colour.</li><li>Material finish and opacity.</li><li>Label or print artwork.</li><li>How the jar meets the shelf: standing by itself, or inside a secondary pack that shows the jar.</li></ul></div>
           </div>
         </div>
       </div>
     </div>
-    <div class="parts"><span class="k">Pieces per unit</span><span class="part">Jar</span><span class="part">Cap</span><span class="part">Label</span></div>
   </article>
 
   <article class="sheet" id="container">
+    <div class="kit cap"><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a lidded refillable container"><use href="#i-container"/></svg><figcaption><b>Container</b><span>Kept and refilled. Likely aluminum, could be glass.</span></figcaption></figure><span class="join" aria-hidden="true">+</span><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a flat capsule pouch"><use href="#i-pouch"/></svg><figcaption><b>Refill pouch</b><span>Inside on the first order.</span></figcaption></figure><span class="opt">Optional: shipper or gift box</span><a class="more" href="#ref-container">Sample photos</a></div>
     <div class="top">
-      <div class="pic">
-        <figure><img src="u/aluminum.jpg" alt="Gold aluminum container, closed"><figcaption>Reference for size and feel only. Material, shape and colour are open. It does not need to be metal.</figcaption></figure>
-        <figure><img src="u/pouch.jpg" alt="White capsule pouch with tear notch"><figcaption>Ships with a refill pouch inside. Pouch shown is a structure reference, ignore its labelling.</figcaption></figure>
-      </div>
       <div class="txt">
         <div class="num">FORMAT 02</div>
         <div class="title"><h3>Premium refillable container</h3><span class="pill">capsule</span><span class="pill dtc">DTC</span></div>
@@ -273,7 +365,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
           <div>
             <h4>Capabilities</h4>
             <ul>
-              <li>Any durable material that reads as premium. The sample is anodised aluminum; metal is not required.</li>
+              <li>Most likely premium aluminum, like the sample. A glass jar is the alternative, the way Hiya does theirs.</li>
               <li>Refillable. Lid comes off, pouch contents tip in.</li>
               <li>Decoration follows the material: emboss, deboss, print or etch.</li>
               <li>First order ships container plus pouch. Refills ship pouch only.</li>
@@ -281,23 +373,153 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
           </div>
           <div>
             <div class="lockd"><h4>Locked</h4><ul><li>25 day capacity.</li><li>Refillable from the pouch.</li><li>Reads as premium and keep-forever.</li></ul></div>
-            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Material. The sample is aluminum but it does not need to be metal.</li><li>Shape. The cylinder shown is not the spec.</li><li>Colour and finish.</li><li>Closure style.</li><li>Decoration method.</li></ul></div>
+            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Shape and surface material. Aluminum is the likely direction, glass is the alternative, and the choice is yours to propose.</li><li>The cylinder shown is not the spec.</li><li>Colour and finish. We are not sure we want it metallic in colour, even in aluminum.</li><li>Closure style.</li><li>Decoration method.</li></ul></div>
           </div>
         </div>
       </div>
     </div>
-    <div class="parts"><span class="k">Pieces per unit</span><span class="part">Container</span><span class="part">Refill pouch</span><span class="part ref">Shipper or gift box, if wanted</span></div>
   </article>
 
   <article class="sheet" id="tin">
+    <div class="kit cap"><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a small round tin, open, with loose capsules"><use href="#i-tin"/></svg><figcaption><b>Tin</b><span>Capsules sit loose inside.</span></figcaption></figure><span class="join" aria-hidden="true">+</span><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a flat capsule pouch"><use href="#i-pouch"/></svg><figcaption><b>Refill pouch</b><span>A smaller version, beside the tin.</span></figcaption></figure><span class="join" aria-hidden="true">+</span><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a carton with a picture of the tin on its front"><use href="#i-carton-tin"/></svg><figcaption><b>Secondary pack</b><span>Holds both. Shows the tin on its face.</span></figcaption></figure><a class="more" href="#ref-tin">Sample photos</a></div>
     <div class="top">
-      <div class="pic">
-        <figure><img src="u/tin-closed.jpg" alt="Small round yellow travel tin, closed"><figcaption>Size and form reference. Embossing is the sample maker's.</figcaption></figure>
-        <figure><img src="u/tin-open.jpg" alt="Travel tin open with loose capsules"><figcaption>Capsules sit loose in the tin.</figcaption></figure>
-        <div class="row2">
-          <figure><img src="u/pouch.jpg" alt="White capsule refill pouch with tear notch"><figcaption>Refill pouch, packed beside the tin inside the secondary. Structure reference only.</figcaption></figure>
-          <figure>
-            <svg viewBox="0 0 280 242" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flat dieline of a tuck end carton: glue flap, side, front, side and back panels, with tuck flaps top and bottom and dust flaps on the sides">
+      <div class="txt">
+        <div class="num">FORMAT 03</div>
+        <div class="title"><h3>Travel tin</h3><span class="pill">capsule</span><span class="pill retail">Retail</span></div>
+        <p class="sub">The second retail capsule format, on shelf alongside the blister trifold. Three pieces: the tin, a refill pouch, and a secondary pack that holds both and carries the shelf face.</p>
+        <div class="cols">
+          <div>
+            <h4>The brief</h4>
+            <dl class="kv">
+              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
+              <dt>Servings</dt><dd><span class="n">14 · 28 capsules</span></dd>
+              <dt>Channel</dt><dd>Retail only</dd>
+              <dt>Products</dt><dd>Full adult capsule range</dd>
+            </dl>
+          </div>
+          <div>
+            <h4>Capabilities</h4>
+            <ul>
+              <li>Metal tin, push or screw lid.</li>
+              <li>Holds loose capsules. No inner liner or tray.</li>
+              <li>Coloured coating, print or emboss on lid and body.</li>
+              <li>Needs a secondary pack to carry retail copy, barcode and the pouch. The box hides the tin, so the box has to show it.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="lockd"><h4>Locked</h4><ul><li>14 serving capacity.</li><li>Ships as tin plus pouch inside a secondary pack.</li><li>The secondary pack shows an image of the tin on its face, so the shopper sees the premium object they are buying.</li></ul></div>
+            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Tin colour, finish and lid.</li><li>Decoration on the tin.</li><li>The secondary pack structure and artwork, including how the tin image is treated.</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sheet" id="blister">
+    <div class="kit cap"><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of an open trifold holding two blister cards"><use href="#i-blister"/></svg><figcaption><b>Blister cards in a trifold</b><span>Two cards. One capsule per cavity.</span></figcaption></figure><span class="join" aria-hidden="true">+</span><figure><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a plain carton"><use href="#i-carton"/></svg><figcaption><b>Secondary pack</b><span>Carries the shelf face.</span></figcaption></figure><a class="more" href="#ref-blister">Sample photos</a></div>
+    <div class="top">
+      <div class="txt">
+        <div class="num">FORMAT 04</div>
+        <div class="title"><h3>Blister trifold</h3><span class="pill">capsule</span><span class="pill retail">Retail</span></div>
+        <p class="sub">Confirmed for retail. The travel tin goes to retail alongside it. The capsule shows through the window, so shell colour is part of the design. The only format whose serving count changes by product.</p>
+        <div class="cols">
+          <div>
+            <h4>The brief</h4>
+            <dl class="kv">
+              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
+              <dt>Stasis</dt><dd><span class="n">14 day · 28 capsules</span></dd>
+              <dt>Thesis</dt><dd><span class="n">12 day · 24 capsules</span></dd>
+              <dt>Day + Night set</dt><dd><span class="n">7 day · 28 capsules</span>, 14 of each</dd>
+              <dt>Channel</dt><dd>Retail only</dd>
+              <dt>Products</dt><dd>Stasis Day, Stasis Night, Stasis Day + Night set, the set in its HCP version, Thesis Clarity, Stress Reset, Neuroprotection, Motivation</dd>
+            </dl>
+          </div>
+          <div>
+            <h4>Capabilities</h4>
+            <ul>
+              <li>Clear blister, one capsule per cavity, foil backed.</li>
+              <li>Cavities can be grouped and labelled by day and week.</li>
+              <li>Cavity count flexes per SKU: 28 for Stasis, 24 for Thesis, 28 split two ways for the set. The card and trifold need to absorb all three.</li>
+              <li>Blister card mounts into a printed trifold with room for usage copy.</li>
+              <li>Lot and expiry print onto the foil per cavity.</li>
+              <li>Needs a secondary pack for shelf.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="lockd"><h4>Locked</h4><ul><li>Foil colour.</li><li>Two capsules per day. Counts of 14, 12 and 7 day by product.</li><li>Trifold outer plus secondary pack.</li></ul></div>
+            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Cavity layout and day labelling.</li><li>Trifold stock, panels and artwork.</li><li>Secondary pack structure and artwork.</li><li>Capsule shell colour per product.</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sheet" id="pouch">
+    <div class="top">
+      <div class="txt">
+        <div class="num">FORMAT 05</div>
+        <div class="title"><h3>Refill pouch</h3><span class="pill">capsule</span><span class="pill lock">component</span></div>
+        <p class="sub">The DTC refill. It ships inside the refillable container on a first order, then sells on its own from the second order on. A smaller version is likely to go inside the retail travel tin. Never a retail shelf product by itself.</p>
+        <div class="cols">
+          <div>
+            <h4>The brief</h4>
+            <dl class="kv">
+              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
+              <dt>DTC</dt><dd><span class="n">25 day</span>. Inside the refillable container on the first order, sold alone as the refill from the second order on</dd>
+              <dt>Retail</dt><dd>A smaller version, <span class="n">14 servings</span>, inside the travel tin. Likely, not yet final.</dd>
+              <dt>Products</dt><dd>One pouch per capsule product</dd>
+            </dl>
+          </div>
+          <div>
+            <h4>Capabilities</h4>
+            <ul>
+              <li>Flexible film, heat sealed, tear notch.</li>
+              <li>Full surface print, matte or gloss.</li>
+              <li>Can be sized to each fill so the pouch matches its vessel.</li>
+              <li>Must carry supplement facts when it is the only labelled piece in a refill shipment.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="lockd"><h4>Locked</h4><ul><li>Not a retail shelf product on its own.</li><li>The DTC refill SKU from the second order on, so it has to work as the only piece in the box.</li><li>Pairs with the refillable container.</li></ul></div>
+            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Pouch shape, size and finish within what fits each vessel.</li><li>Artwork.</li><li>Whether the retail version is a scaled copy of the DTC pouch or its own shape.</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="parts"><span class="k">Where it goes</span><span class="part">Inside the refillable container, first DTC order</span><span class="part">Alone, DTC refill orders</span><span class="part ref">Inside the travel tin, likely</span><a class="more" href="#ref-pouch">Sample photos</a></div>
+  </article>
+</section>
+
+<section id="shells">
+  <div class="sechead"><h2>Capsule shell colour</h2><p>A design lever, not a manufacturing detail.</p></div>
+  <div class="shells">
+    <div class="shellrow cap"><figure><svg viewBox="0 0 120 60" role="img" aria-label="Drawing of a capsule in one colour"><use href="#i-shell-one"/></svg><figcaption><b>Single colour</b><span>cap and body match</span></figcaption></figure><figure><svg viewBox="0 0 120 60" role="img" aria-label="Drawing of a capsule with two different coloured halves"><use href="#i-shell-two"/></svg><figcaption><b>Two tone</b><span>cap and body differ</span></figcaption></figure><figure><svg viewBox="0 0 120 60" role="img" aria-label="Drawing of a clear capsule with the fill visible"><use href="#i-shell-clear"/></svg><figcaption><b>Clear</b><span>the fill shows through</span></figcaption></figure></div>
+    <div>
+      <p>These are the shell options available to us: single colour, two tone, and clear. The same shell shows through the blister window and sits loose in both tins, so one colour per product carries across all three capsule formats.</p>
+      <p>Suggested order of work: assign a shell colour to each capsule product first, then design the blister card, tin and container around it.</p>
+      <p><span class="pill yours">yours</span> Nothing about shell colour is locked. The real sample trays are in the <a href="#ref-shells" style="color:var(--accent)">sample photos</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="decided">
+  <div class="sechead"><h2>Already decided</h2><p>So nobody re-opens these.</p></div>
+  <ul class="dec">
+    <li><b>Gummies stay in plastic.</b>Tin was ruled out for gummies.</li>
+    <li><b>25 is DTC, 14 is retail.</b>For both substrates. The blister is the one exception: 14 day for Stasis, 12 day for Thesis, 7 day for the Day + Night set.</li>
+    <li><b>Every capsule product is two per serving.</b>So 25 day is 50 capsules, 14 day is 28 and 12 day is 24, in every capsule format.</li>
+    <li><b>The refillable container is DTC only.</b>Blister trifold and travel tin are retail only, and both go to retail. It is no longer one or the other.</li>
+    <li><b>The pouch is the DTC refill.</b>First order ships container plus pouch. From the second order on, the pouch sells alone. It never goes on a retail shelf by itself; a smaller version is likely inside the retail tin.</li>
+    <li><b>Blister foil colour is fixed.</b>Everything else on the blister unit is open.</li>
+  </ul>
+</section>
+
+<section id="samples">
+  <div class="sechead"><h2>Sample photos</h2><p>The physical samples, for size and structure only. Never the look.</p></div>
+  <div class="refgroup" id="ref-jar"><h3>Gummy jar</h3><div class="refgrid"><figure><img src="u/jar-25.jpg" alt="Frosted plastic gummy jar with a white cap" loading="lazy"><figcaption>25 serving jar, current Stasis Kids. Label and jar are inspiration only.</figcaption></figure><figure><img src="u/jar-14.jpg" alt="Smaller solid white plastic gummy jar" loading="lazy"><figcaption>Unprinted sample at the smaller size.</figcaption></figure></div></div>
+  <div class="refgroup" id="ref-container"><h3>Premium refillable container</h3><div class="refgrid"><figure><img src="u/aluminum.jpg" alt="Gold anodised aluminum container, closed" loading="lazy"><figcaption>Size and feel only. Likely aluminum like this, possibly a glass jar. Shape and surface material are open, and it may not stay metallic in colour.</figcaption></figure></div></div>
+  <div class="refgroup" id="ref-pouch"><h3>Refill pouch</h3><div class="refgrid"><figure><img src="u/pouch.jpg" alt="White capsule pouch with a tear notch" loading="lazy"><figcaption>Structure reference. Ignore the labelling and count on this sample.</figcaption></figure></div></div>
+  <div class="refgroup" id="ref-tin"><h3>Travel tin</h3><div class="refgrid"><figure><img src="u/tin-closed.jpg" alt="Small round yellow travel tin, closed" loading="lazy"><figcaption>Size and form reference. Embossing is the sample maker's.</figcaption></figure><figure><img src="u/tin-open.jpg" alt="Travel tin open with loose capsules inside" loading="lazy"><figcaption>Capsules sit loose in the tin.</figcaption></figure><figure><svg viewBox="0 0 280 242" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flat dieline of a tuck end carton: glue flap, side, front, side and back panels, with tuck flaps top and bottom and dust flaps on the sides">
               <rect x="0" y="0" width="280" height="242" fill="var(--paper)"/>
               <rect x="14" y="66" width="252" height="110" fill="var(--bg)"/>
               <g stroke="var(--ink-2)" stroke-width="0.8" stroke-dasharray="3 2" fill="none">
@@ -333,155 +555,12 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-fa
                 <text x="166" y="196">DUST</text>
               </g>
               <text x="140" y="238" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="6.5" fill="var(--ink-2)" text-anchor="middle">solid = cut · dashed = fold · not to scale</text>
-            </svg>
-            <figcaption>Secondary pack, schematic dieline. A tuck end carton holding the tin and the pouch. The front carries an image of the tin. Structure, proportions and artwork are yours.</figcaption>
-          </figure>
-        </div>
-      </div>
-      <div class="txt">
-        <div class="num">FORMAT 03</div>
-        <div class="title"><h3>Travel tin</h3><span class="pill">capsule</span><span class="pill retail">Retail</span></div>
-        <p class="sub">Retail option B. We are choosing between this and the blister trifold, and only one will ship. Three pieces: the tin, a refill pouch, and a secondary pack that holds both and carries the shelf face.</p>
-        <div class="cols">
-          <div>
-            <h4>The brief</h4>
-            <dl class="kv">
-              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
-              <dt>Servings</dt><dd><span class="n">14 · 28 capsules</span></dd>
-              <dt>Channel</dt><dd>Retail only</dd>
-              <dt>Products</dt><dd>Full adult capsule range</dd>
-            </dl>
-          </div>
-          <div>
-            <h4>Capabilities</h4>
-            <ul>
-              <li>Metal tin, push or screw lid.</li>
-              <li>Holds loose capsules. No inner liner or tray.</li>
-              <li>Coloured coating, print or emboss on lid and body.</li>
-              <li>Needs a secondary pack to carry retail copy, barcode and the pouch. The box hides the tin, so the box has to show it.</li>
-            </ul>
-          </div>
-          <div>
-            <div class="lockd"><h4>Locked</h4><ul><li>14 serving capacity.</li><li>Ships as tin plus pouch inside a secondary pack.</li><li>The secondary pack shows an image of the tin on its face, so the shopper sees the premium object they are buying.</li></ul></div>
-            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Tin colour, finish and lid.</li><li>Decoration on the tin.</li><li>The secondary pack structure and artwork, including how the tin image is treated.</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="parts"><span class="k">Pieces per unit</span><span class="part">Tin</span><span class="part">Refill pouch</span><span class="part">Secondary pack</span></div>
-  </article>
-
-  <article class="sheet" id="blister">
-    <div class="top">
-      <div class="pic">
-        <figure><img src="u/blister-open.jpg" alt="Open trifold with two blister panels, Week 1 and Week 2"><figcaption>Open: two panels, seven days each, two capsules per day.</figcaption></figure>
-        <div class="row2">
-          <figure><img src="u/blister-back.jpg" alt="Silver foil back of a blister panel"><figcaption>Foil back. Colour is locked.</figcaption></figure>
-          <figure><img src="u/sleeve.jpg" alt="Closed trifold cover"><figcaption>Closed trifold.</figcaption></figure>
-        </div>
-        <figure><img src="u/carton.jpg" alt="Outer carton for the blister trifold"><figcaption>Secondary carton. Structure reference only.</figcaption></figure>
-      </div>
-      <div class="txt">
-        <div class="num">FORMAT 04</div>
-        <div class="title"><h3>Blister trifold</h3><span class="pill">capsule</span><span class="pill retail">Retail</span></div>
-        <p class="sub">Retail option A. We are choosing between this and the travel tin, and only one will ship. The capsule shows through the window, so shell colour is part of the design. The only format whose serving count changes by product.</p>
-        <div class="cols">
-          <div>
-            <h4>The brief</h4>
-            <dl class="kv">
-              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
-              <dt>Stasis</dt><dd><span class="n">14 day · 28 capsules</span></dd>
-              <dt>Thesis</dt><dd><span class="n">12 day · 24 capsules</span></dd>
-              <dt>Day + Night set</dt><dd><span class="n">7 day · 28 capsules</span>, 14 of each</dd>
-              <dt>Channel</dt><dd>Retail only</dd>
-              <dt>Products</dt><dd>Stasis Day, Stasis Night, Stasis Day + Night set, Thesis Clarity, Stress Reset, Neuroprotection, Motivation</dd>
-            </dl>
-          </div>
-          <div>
-            <h4>Capabilities</h4>
-            <ul>
-              <li>Clear blister, one capsule per cavity, foil backed.</li>
-              <li>Cavities can be grouped and labelled by day and week.</li>
-              <li>Cavity count flexes per SKU: 28 for Stasis, 24 for Thesis, 28 split two ways for the set. The card and trifold need to absorb all three.</li>
-              <li>Blister card mounts into a printed trifold with room for usage copy.</li>
-              <li>Lot and expiry print onto the foil per cavity.</li>
-              <li>Needs a secondary pack for shelf.</li>
-            </ul>
-          </div>
-          <div>
-            <div class="lockd"><h4>Locked</h4><ul><li>Foil colour.</li><li>Two capsules per day. Counts of 14, 12 and 7 day by product.</li><li>Trifold outer plus secondary pack.</li></ul></div>
-            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Cavity layout and day labelling.</li><li>Trifold stock, panels and artwork.</li><li>Secondary pack structure and artwork.</li><li>Capsule shell colour per product.</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="parts"><span class="k">Pieces per unit</span><span class="part">Blister card</span><span class="part">Trifold</span><span class="part">Secondary pack</span></div>
-  </article>
-
-  <article class="sheet" id="pouch">
-    <div class="top">
-      <div class="pic">
-        <figure><img src="u/pouch.jpg" alt="White stand-up capsule pouch with tear notch"><figcaption>Structure reference. Ignore the labelling and count on this sample.</figcaption></figure>
-      </div>
-      <div class="txt">
-        <div class="num">FORMAT 05</div>
-        <div class="title"><h3>Refill pouch</h3><span class="pill">capsule</span><span class="pill lock">component</span></div>
-        <p class="sub">The DTC refill. It ships inside the refillable container on a first order, then sells on its own from the second order on. A smaller version is likely to go inside the retail travel tin. Never a retail shelf product by itself.</p>
-        <div class="cols">
-          <div>
-            <h4>The brief</h4>
-            <dl class="kv">
-              <dt>Substrate</dt><dd>Capsules, two per serving</dd>
-              <dt>DTC</dt><dd><span class="n">25 day</span>. Inside the refillable container on the first order, sold alone as the refill from the second order on</dd>
-              <dt>Retail</dt><dd>A smaller version, <span class="n">14 servings</span>, inside the travel tin. Likely, not yet final.</dd>
-              <dt>Products</dt><dd>One pouch per capsule product</dd>
-            </dl>
-          </div>
-          <div>
-            <h4>Capabilities</h4>
-            <ul>
-              <li>Flexible film, heat sealed, tear notch.</li>
-              <li>Full surface print, matte or gloss.</li>
-              <li>Can be sized to each fill so the pouch matches its vessel.</li>
-              <li>Must carry supplement facts when it is the only labelled piece in a refill shipment.</li>
-            </ul>
-          </div>
-          <div>
-            <div class="lockd"><h4>Locked</h4><ul><li>Not a retail shelf product on its own.</li><li>The DTC refill SKU from the second order on, so it has to work as the only piece in the box.</li><li>Pairs with the refillable container.</li></ul></div>
-            <div class="yoursd" style="margin-top:12px"><h4>Yours</h4><ul><li>Pouch shape, size and finish within what fits each vessel.</li><li>Artwork.</li><li>Whether the retail version is a scaled copy of the DTC pouch or its own shape.</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="parts"><span class="k">Where it goes</span><span class="part">Inside the refillable container, first DTC order</span><span class="part">Alone, DTC refill orders</span><span class="part ref">Inside the travel tin, likely</span></div>
-  </article>
+            </svg><figcaption>Secondary pack, schematic dieline. A tuck end carton holding the tin and the pouch, with an image of the tin on the front. Structure, proportions and artwork are yours.</figcaption></figure></div></div>
+  <div class="refgroup" id="ref-blister"><h3>Blister trifold</h3><div class="refgrid"><figure><img src="u/blister-open.jpg" alt="Open trifold with two blister panels, Week 1 and Week 2" loading="lazy"><figcaption>Open: two panels, seven days each, two capsules per day.</figcaption></figure><figure><img src="u/blister-back.jpg" alt="Silver foil back of a blister panel" loading="lazy"><figcaption>Foil back. Colour is locked.</figcaption></figure><figure><img src="u/sleeve.jpg" alt="Closed trifold cover" loading="lazy"><figcaption>Closed trifold.</figcaption></figure><figure><img src="u/carton.jpg" alt="Outer carton for the blister trifold" loading="lazy"><figcaption>Secondary carton. Structure reference only.</figcaption></figure></div></div>
+  <div class="refgroup" id="ref-shells"><h3>Capsule shells</h3><div class="refgrid"><figure><img src="u/shells.jpg" alt="Two sample trays of capsule shells in single colours, two tone and clear" loading="lazy"><figcaption>The shell options available: single colour, two tone and clear.</figcaption></figure></div></div>
 </section>
 
-<section id="shells">
-  <div class="sechead"><h2>Capsule shell colour</h2><p>A design lever, not a manufacturing detail.</p></div>
-  <div class="shells">
-    <img src="u/shells.jpg" alt="Two sample trays of capsule shells in single colours, two tone and clear">
-    <div>
-      <p>These are the shell options available to us: single colour, two tone, and clear. The same shell shows through the blister window and sits loose in both tins, so one colour per product carries across all three capsule formats.</p>
-      <p>Suggested order of work: assign a shell colour to each capsule product first, then design the blister card, tin and container around it.</p>
-      <p><span class="pill yours">yours</span> Nothing about shell colour is locked.</p>
-    </div>
-  </div>
-</section>
-
-<section id="decided">
-  <div class="sechead"><h2>Already decided</h2><p>So nobody re-opens these.</p></div>
-  <ul class="dec">
-    <li><b>Gummies stay in plastic.</b>Tin was ruled out for gummies.</li>
-    <li><b>25 is DTC, 14 is retail.</b>For both substrates. The blister is the one exception: 14 day for Stasis, 12 day for Thesis, 7 day for the Day + Night set.</li>
-    <li><b>Every capsule product is two per serving.</b>So 25 day is 50 capsules, 14 day is 28 and 12 day is 24, in every capsule format.</li>
-    <li><b>The refillable container is DTC only.</b>Travel tin and blister are retail only, and it will be one or the other, not both.</li>
-    <li><b>The pouch is the DTC refill.</b>First order ships container plus pouch. From the second order on, the pouch sells alone. It never goes on a retail shelf by itself; a smaller version is likely inside the retail tin.</li>
-    <li><b>Blister foil colour is fixed.</b>Everything else on the blister unit is open.</li>
-  </ul>
-</section>
-
-<footer>Samples photographed 3 Nov 2026. Travel tin and blister samples are other brands' packs, used for structure only. The ten SKUs to design are on the <a href="sku-shortlist.html">SKU shortlist</a>.</footer>
+<footer>Samples photographed 3 Nov 2026. Travel tin and blister samples are other brands' packs, used for structure only.</footer>
 </div>
-</body>
-</html>
+
+</body></html>

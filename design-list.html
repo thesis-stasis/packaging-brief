@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dayjob Design List</title><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single clean list. Four format cards, each naming its pieces once, with the SKUs to design listed underneath. Nothing else. */
+:root{
+  --bg:#F4F5F2; --paper:#FFFFFF; --ink:#1A1D1B; --ink-2:#5A605C; --line:#D9DDD8;
+  --accent:#1F4FC4; --accent-soft:#E3E9FA;
+  --lock:#6B7270; --lock-soft:#E8EAE8;
+  --retail:#1E6B3A; --retail-soft:#DDF0E3;
+  --gummy:#C2411F; --gummy-soft:#FBE4DC;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15181A; --paper:#1E2224; --ink:#ECEEEA; --ink-2:#A3AAA6; --line:#343A3C;
+    --accent:#8AA6F2; --accent-soft:#25304A; --lock:#A8AFAC; --lock-soft:#2C3133;
+    --retail:#7FD39A; --retail-soft:#1D3626; --gummy:#F09A80; --gummy-soft:#432219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15181A; --paper:#1E2224; --ink:#ECEEEA; --ink-2:#A3AAA6; --line:#343A3C;
+  --accent:#8AA6F2; --accent-soft:#25304A; --lock:#A8AFAC; --lock-soft:#2C3133;
+  --retail:#7FD39A; --retail-soft:#1D3626; --gummy:#F09A80; --gummy-soft:#432219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+h1,h2{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px);font-weight:700;letter-spacing:-.01em}
+h2{font-size:24px;font-weight:700}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+header{padding-block:44px 8px}
+.lede{margin-top:14px;font-size:17px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.list{display:grid;gap:14px;margin-top:22px}
+.gum{--tint:var(--gummy-soft)}
+.cap{--tint:var(--accent-soft)}
+.fmt{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ills{display:flex;gap:8px}
+.fhead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 20px;border-bottom:2px solid var(--ink)}
+.ill{display:block;width:72px;height:72px;max-width:100%;background:var(--bg);border-radius:8px}
+.ft{min-width:0}
+.ft p{color:var(--ink-2);font-size:14px;margin-top:4px}
+.count{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.skus{margin:0;padding:0;list-style:none}
+.skus li{display:grid;grid-template-columns:36px minmax(0,1fr) minmax(0,auto) 68px;gap:6px 14px;align-items:baseline;padding:12px 20px;border-bottom:1px solid var(--line)}
+.skus li:last-child{border-bottom:0}
+.skus .i{font-family:var(--mono);font-weight:500;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.skus b{font-family:var(--display);font-size:19px;line-height:1.15;min-width:0}
+.skus .sz{font-family:var(--mono);font-size:13px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;justify-self:end;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.pill.dtc{background:var(--accent-soft);color:var(--accent)}
+.pill.retail{background:var(--retail-soft);color:var(--retail)}
+.pill.hcp{background:var(--lock-soft);color:var(--lock)}
+.fnote{padding:10px 20px 12px;border-top:1px solid var(--line);background:var(--bg);font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.i-o{fill:var(--paper);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.i-n{stroke-width:1.75}
+.i-t{fill:var(--tint,var(--accent-soft))}
+.i-h{fill:none;stroke:var(--ink-2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.i-f{fill:none;stroke:var(--ink-2);stroke-width:1.25;stroke-dasharray:3 3}
+.i-p{fill:var(--paper);stroke:var(--ink);stroke-width:1}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:13px;color:var(--ink-2);align-items:center}
+.key span.k{display:inline-flex;gap:8px;align-items:center}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer a{color:var(--accent)}
+@media (max-width:620px){
+  .fhead{grid-template-columns:auto minmax(0,1fr);padding:14px 16px}
+  .ill{width:56px;height:56px}
+  .count{grid-column:2}
+  .skus li{grid-template-columns:30px minmax(0,1fr) auto;padding:12px 16px}
+  .skus .sz{grid-column:2 / -1;grid-row:2;text-align:left}
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-jar" viewBox="0 0 120 120">
+  <rect class="i-o i-t" x="37" y="16" width="46" height="17" rx="3.5"/>
+  <path class="i-h" d="M46 20.500v8M53 20.500v8M60 20.500v8M67 20.500v8M74 20.500v8"/>
+  <path class="i-o" d="M42 33h36v4q12 2 12 14v45q0 10-10 10h-40q-10 0-10-10v-45q0-12 12-14z"/>
+  <path class="i-o i-t" d="M30 58h60v30h-60z"/>
+  <path class="i-h" d="M40 68h26M40 76h40"/>
+</symbol>
+<symbol id="i-container" viewBox="0 0 120 120">
+  <rect class="i-o" x="32" y="38" width="56" height="68" rx="7"/>
+  <rect class="i-o i-t" x="29" y="16" width="62" height="25" rx="7"/>
+  <path class="i-h" d="M42 52v42"/>
+  <circle class="i-h" cx="62" cy="74" r="8"/>
+</symbol>
+<symbol id="i-pouch" viewBox="0 0 120 120">
+  <path class="i-o" d="M36 18h48a3 3 0 0 1 3 3v78a5 5 0 0 1-5 5h-44a5 5 0 0 1-5-5v-78a3 3 0 0 1 3-3z"/>
+  <path class="i-h" d="M33 31h54M33 25h5M82 25h5M33 96q27-9 54 0"/>
+  <rect class="i-o i-t i-n" x="43" y="44" width="34" height="26" rx="2"/>
+  <path class="i-h" d="M43 78h34M43 85h22"/>
+</symbol>
+<symbol id="i-blister" viewBox="0 0 120 120">
+  <rect class="i-o" x="5" y="27" width="110" height="66" rx="3"/>
+  <path class="i-f" d="M38 27v66M77 27v66"/>
+  <path class="i-h" d="M11 40h19M11 47h21M11 54h14"/>
+  <rect class="i-t" x="11" y="66" width="21" height="18" rx="2"/>
+  <rect class="i-o i-t i-n" x="42.500" y="33" width="30" height="54" rx="3"/>
+  <rect class="i-o i-t i-n" x="81" y="33" width="30" height="54" rx="3"/>
+  <rect class="i-p" x="46" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="46" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="59" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="37" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="44" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="51" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="58" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="65" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="72" width="10" height="4" rx="2"/><rect class="i-p" x="84.5" y="79" width="10" height="4" rx="2"/><rect class="i-p" x="97.5" y="79" width="10" height="4" rx="2"/>
+</symbol>
+<symbol id="i-tin" viewBox="0 0 120 120">
+  <path class="i-o i-t" d="M38 38v7a35 12 0 0 0 70 0v-7"/>
+  <ellipse class="i-o i-t" cx="73" cy="38" rx="35" ry="12"/>
+  <path class="i-o" d="M12 72v15a40 15 0 0 0 80 0v-15"/>
+  <ellipse class="i-o" cx="52" cy="72" rx="40" ry="15"/>
+  <ellipse class="i-h" cx="52" cy="73" rx="34" ry="11.500"/>
+  <g transform="rotate(-18 40 73)"><rect class="i-o i-t i-n" x="30" y="69" width="20" height="8" rx="4"/><path class="i-h" d="M40 69v8"/></g>
+  <g transform="rotate(8 53 67)"><rect class="i-o i-t i-n" x="43" y="63" width="20" height="8" rx="4"/><path class="i-h" d="M53 63v8"/></g>
+  <g transform="rotate(16 65 76)"><rect class="i-o i-t i-n" x="55" y="72" width="20" height="8" rx="4"/><path class="i-h" d="M65 72v8"/></g>
+</symbol>
+<symbol id="i-carton-tin" viewBox="0 0 120 120">
+  <path class="i-o i-t" d="M24 38l14-14h52l-14 14z"/>
+  <path class="i-o" d="M76 38l14-14v64l-14 14z"/>
+  <path class="i-o" d="M24 38h52v64h-52z"/>
+  <ellipse class="i-o i-t i-n" cx="50" cy="62" rx="17" ry="7"/>
+  <path class="i-h" d="M33 62v5a17 7 0 0 0 34 0v-5M33 86h34M33 92h22"/>
+</symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Stasis &amp; Thesis · Retail packaging · For Dayjob</div>
+  <h1>The ten to design</h1>
+  <p class="lede">Ten SKUs across four pack formats. Each card names the format and its pieces once, then lists the products to design in it.</p>
+  <div class="meta"><span>Owner: Molly</span><span>Updated 19 Nov 2026</span><span>10 SKUs · 4 formats</span></div>
+  <div class="key">
+    <span class="k"><span class="pill dtc">DTC</span>sold on our own site</span>
+    <span class="k"><span class="pill retail">Retail</span>sold in stores</span>
+  </div>
+</header>
+
+<div class="list">
+  <article class="fmt cap">
+    <div class="fhead">
+      <div class="ills"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a lidded refillable container"><use href="#i-container"/></svg><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a flat capsule refill pouch"><use href="#i-pouch"/></svg></div>
+      <div class="ft"><h2>Premium refillable container with refill pouch</h2><p>Container + refill pouch, always together. Shipper or gift box optional.</p></div>
+      <span class="count">2 SKUs</span>
+    </div>
+    <ol class="skus"><li><span class="i">01</span><b>Stasis Night</b><span class="sz">25 day · 50 capsules</span><span class="pill dtc">DTC</span></li><li><span class="i">02</span><b>Thesis Clarity</b><span class="sz">25 day · 50 capsules</span><span class="pill dtc">DTC</span></li></ol>
+  </article>
+  <article class="fmt gum">
+    <div class="fhead">
+      <div class="ills"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a plastic gummy jar with a screw cap"><use href="#i-jar"/></svg></div>
+      <div class="ft"><h2>Gummy jar</h2><p>Plastic jar + cap + label. On shelf alone or in a secondary pack that shows the jar: your call.</p></div>
+      <span class="count">2 SKUs</span>
+    </div>
+    <ol class="skus"><li><span class="i">03</span><b>Stasis Kids Day</b><span class="sz">25 servings</span><span class="pill dtc">DTC</span></li><li><span class="i">04</span><b>Thesis Kids Steady Focus</b><span class="sz">14 servings · the smaller jar</span><span class="pill retail">Retail</span></li></ol>
+  </article>
+  <article class="fmt cap">
+    <div class="fhead">
+      <div class="ills"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of an open trifold holding two blister cards"><use href="#i-blister"/></svg></div>
+      <div class="ft"><h2>Blister trifold</h2><p>Blister cards + printed trifold + secondary pack.</p></div>
+      <span class="count">5 SKUs</span>
+    </div>
+    <ol class="skus"><li><span class="i">05</span><b>Stasis Day</b><span class="sz">14 day · 28 capsules</span><span class="pill retail">Retail</span></li><li><span class="i">06</span><b>Stasis Day + Night set</b><span class="sz">7 day · 28 capsules, 14 of each</span><span class="pill retail">Retail</span></li><li><span class="i">07</span><b>Thesis Neuroprotection</b><span class="sz">12 day · 24 capsules</span><span class="pill retail">Retail</span></li><li><span class="i">08</span><b>Thesis Clarity</b><span class="sz">12 day · 24 capsules</span><span class="pill retail">Retail</span></li><li><span class="i">09</span><b>Thesis Stress Reset</b><span class="sz">12 day · 24 capsules</span><span class="pill retail">Retail</span></li></ol>
+  </article>
+  <article class="fmt cap">
+    <div class="fhead">
+      <div class="ills"><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a small round tin, open, with loose capsules"><use href="#i-tin"/></svg><svg class="ill" viewBox="0 0 120 120" role="img" aria-label="Drawing of a carton with a picture of the tin on its front"><use href="#i-carton-tin"/></svg></div>
+      <div class="ft"><h2>Travel tin with exterior pack</h2><p>Tin + refill pouch, inside an exterior pack that shows the tin on its face.</p></div>
+      <span class="count">1 SKU</span>
+    </div>
+    <ol class="skus"><li><span class="i">10</span><b>Stasis Night</b><span class="sz">14 servings · 28 capsules</span><span class="pill retail">Retail</span></li></ol>
+  </article>
+</div>
+
+<footer>Every capsule product is two capsules per serving. What each format can do, what is locked and what is yours, and photos of the physical samples are on the <a href="format-map.html">Retail Format Map</a>.</footer>
+</div>
+
+</body></html>
